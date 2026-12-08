@@ -6,7 +6,7 @@ const PROJECTS = [
     name: "FixMate — Home Service Booking Platform",
     desc: "A full-stack platform where customers book verified professionals by picking a real time slot, while providers manage their services, availability, and bookings from a live dashboard. Secured with JWT authentication and designed in Figma.",
     stack: ["Spring Boot", "JWT", "PostgreSQL", "React", "Figma"],
-    github: "#",
+    github: "https://github.com/YeshiniWckramasinghe/FixMate",
     demo: "#",
   },
   {
