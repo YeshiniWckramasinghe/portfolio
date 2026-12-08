@@ -2,6 +2,14 @@ import "./Projects.css";
 
 const PROJECTS = [
   {
+    hash: "b17d93",
+    name: "FixMate — Home Service Booking Platform",
+    desc: "A full-stack platform where customers book verified professionals by picking a real time slot, while providers manage their services, availability, and bookings from a live dashboard. Secured with JWT authentication and designed in Figma.",
+    stack: ["Spring Boot", "JWT", "PostgreSQL", "React", "Figma"],
+    github: "#",
+    demo: "#",
+  },
+  {
     hash: "e52b8d",
     name: "HealthQ — Hospital OPD Appointment & Queue Management",
     desc: "A mobile app for government hospital OPDs that lets patients book appointments, check doctor availability, and track their queue position in real time, while OPD staff and doctors manage patients, schedules, and appointments from a dedicated dashboard.",
@@ -66,7 +74,9 @@ export default function Projects() {
               <div className="project-top">
                 <span className="commit-hash">#{p.hash}</span>
                 <div className="project-links">
-                  <a href={p.github} target="_blank" rel="noreferrer">Code</a>
+                  {p.github !== "#" && (
+                    <a href={p.github} target="_blank" rel="noreferrer">Code</a>
+                  )}
                   {p.demo !== "#" && (
                     <a href={p.demo} target="_blank" rel="noreferrer">Demo</a>
                   )}
